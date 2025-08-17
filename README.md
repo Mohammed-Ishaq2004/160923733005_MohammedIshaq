@@ -1,8 +1,8 @@
 # Spring Boot Student Profile & Task Management API
 
 ## Author
-**Name:** Mir Rahmath Ali 
-**Roll No:** 160923733047
+**Name:** Mohammed Ishaq
+**Roll No:** 160923733005
 
 ---
 
